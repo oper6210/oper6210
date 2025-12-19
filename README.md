@@ -1,7 +1,7 @@
 # 👋
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Welcome%20to%20oper6210's%20Space&fontSize=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Welcome%20to%20GotoMa's%20Space&fontSize=50" />
 </div>
 
 <div align="center">
